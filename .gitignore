@@ -1,0 +1,20 @@
+# Temporary files
+*.apk
+!example/*.apk
+*.keystore
+*.jks
+
+# Work directories
+decompiled/
+temp/
+work/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
